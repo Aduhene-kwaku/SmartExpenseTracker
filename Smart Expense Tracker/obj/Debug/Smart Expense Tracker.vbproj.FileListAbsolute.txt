@@ -1,0 +1,12 @@
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\bin\Debug\Smart Expense Tracker.exe.config
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\bin\Debug\Smart Expense Tracker.exe
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\bin\Debug\Smart Expense Tracker.pdb
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\bin\Debug\Smart Expense Tracker.xml
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.vbproj.AssemblyReference.cache
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart_Expense_Tracker.Resources.resources
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.vbproj.GenerateResource.cache
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.vbproj.CoreCompileInputs.cache
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.exe
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.xml
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart Expense Tracker.pdb
+C:\Users\solomon atima\source\repos\Smart Expense Tracker\obj\Debug\Smart_Expense_Tracker.Form1.resources
